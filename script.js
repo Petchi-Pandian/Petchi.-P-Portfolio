@@ -113,12 +113,12 @@ document.addEventListener('DOMContentLoaded', () => {
       const isShowingSource = heroCardFrame.classList.contains('show-source');
       if (isShowingSource) {
         heroCardFrame.classList.remove('show-source');
-        if (photoToggleLabel) photoToggleLabel.textContent = 'AI-Enhanced Portrait';
-        showToast('Viewing: AI-Enhanced Studio Portrait');
+        if (photoToggleLabel) photoToggleLabel.textContent = 'Portrait Photo';
+        showToast('Viewing: Portrait Photo');
       } else {
         heroCardFrame.classList.add('show-source');
-        if (photoToggleLabel) photoToggleLabel.textContent = 'Original Photo Reference';
-        showToast('Viewing: Authentic Reference Photo');
+        if (photoToggleLabel) photoToggleLabel.textContent = 'Outdoor Photo';
+        showToast('Viewing: Outdoor Photo');
       }
     });
   }
@@ -147,17 +147,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (thumbStudio) {
     thumbStudio.addEventListener('click', () => {
-      setAboutPhoto('assets/images/about-portrait.jpg', thumbStudio, 'Studio AI Portrait');
+      setAboutPhoto('assets/images/original-developer-screen.jpg', thumbStudio, 'Veelead Office Workstation');
     });
   }
   if (thumbExecutive) {
     thumbExecutive.addEventListener('click', () => {
-      setAboutPhoto('assets/images/hero-portrait.jpg', thumbExecutive, 'Executive AI Portrait');
+      setAboutPhoto('assets/images/original-portrait-warm.jpg', thumbExecutive, 'Portrait Photo');
     });
   }
   if (thumbWorkstation) {
     thumbWorkstation.addEventListener('click', () => {
-      setAboutPhoto('assets/images/original-developer-screen.jpg', thumbWorkstation, 'Veelead Office Workstation');
+      setAboutPhoto('assets/images/original-workspace-desk.jpg', thumbWorkstation, 'Working at Desk');
     });
   }
 
