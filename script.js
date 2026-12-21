@@ -113,12 +113,12 @@ document.addEventListener('DOMContentLoaded', () => {
       const isShowingSource = heroCardFrame.classList.contains('show-source');
       if (isShowingSource) {
         heroCardFrame.classList.remove('show-source');
-        if (photoToggleLabel) photoToggleLabel.textContent = 'Portrait Photo';
-        showToast('Viewing: Portrait Photo');
+        if (photoToggleLabel) photoToggleLabel.textContent = 'Executive Portrait';
+        showToast('Viewing: Executive Portrait');
       } else {
         heroCardFrame.classList.add('show-source');
-        if (photoToggleLabel) photoToggleLabel.textContent = 'Outdoor Photo';
-        showToast('Viewing: Outdoor Photo');
+        if (photoToggleLabel) photoToggleLabel.textContent = 'Original Photo';
+        showToast('Viewing: Original Photo');
       }
     });
   }
