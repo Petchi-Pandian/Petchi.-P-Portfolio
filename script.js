@@ -267,6 +267,24 @@ document.addEventListener('DOMContentLoaded', () => {
         'Enforced strict status management (Draft, Submitted, Under Review, Approved, PO Issued, Closed) with complete audit trail.'
       ]
     },
+    'power-automate-flows': {
+      title: 'Enterprise Power Automate Cloud Flows',
+      category: 'Client Production Workflow Automation',
+      image: 'assets/projects/project-power-automate.jpg',
+      badge: 'Client Production Flows',
+      status: 'Client Production',
+      tech: ['Power Automate Cloud Flows', 'SharePoint Online', 'Excel Online (Business)', 'Outlook Approvals', 'Scheduled Triggers'],
+      problem:
+        'Enterprise teams faced manual bottlenecks chasing multi-approver email sign-offs, missed review deadlines due to lack of reminders, time-consuming manual export of SharePoint list records into Excel reports, and inconsistent status updates to requestors.',
+      solution:
+        'Engineered a suite of resilient Power Automate Cloud Flows in production covering Multiple Approver Approve Email Automation, Scheduled Reminder Email Notifications, automated SharePoint List-to-Excel file generation, and real-time Status Notification Email flows.',
+      contribution: [
+        'Built Multiple Approver Approve Email Automation with dynamic approver routing, sequential/parallel sign-off handling, and response logging.',
+        'Configured Scheduled Reminder Email Notification flows that monitor pending items and dispatch automated follow-up reminders before SLA deadlines.',
+        'Automated SharePoint List records export into structured Excel files using Excel Online (Business) actions for management reporting.',
+        'Implemented Status Notification Email flows providing instant, formatted updates to stakeholders whenever record statuses transition.'
+      ]
+    },
     'spfx-portals': {
       title: 'SPFx Applications — Leave, Lunch & HR Portals',
       category: 'SharePoint Modern Framework Development',
@@ -287,8 +305,8 @@ document.addEventListener('DOMContentLoaded', () => {
     'powerbi-enrollment': {
       title: 'Student Enrollment & Trend Dashboard',
       category: 'Business Intelligence & Academic Analytics',
-      image: 'assets/projects/project-powerbi-dash.svg',
-      badge: 'Conceptual Vector Graphic',
+      image: 'assets/projects/project-powerbi-dash.jpg',
+      badge: 'Product Visual',
       tech: ['Power BI', 'DAX Measures', 'Data Modeling', 'Power Query', 'Interactive Telemetry'],
       problem:
         'Academic admissions leadership lacked a unified tool to analyze year-over-year enrollment trends, regional student demographics, departmental intake distribution, and retention rates across academic cycles.',
@@ -304,8 +322,8 @@ document.addEventListener('DOMContentLoaded', () => {
     'vendor-hr': {
       title: 'Vendor & HR Management Applications',
       category: 'Enterprise Compliance & Operations',
-      image: 'assets/projects/project-vendor-hr.svg',
-      badge: 'Conceptual Vector Graphic',
+      image: 'assets/projects/project-vendor-hr.jpg',
+      badge: 'Product Visual',
       tech: ['Power Apps', 'Power Automate', 'SharePoint Online', 'Data Validation', 'Document Checklists'],
       problem:
         'Vendor onboarding and employee lifecycle management involved manual document collection, high risk of missing statutory certificates, and uncoordinated handoffs between procurement, legal, and HR departments.',
@@ -321,8 +339,8 @@ document.addEventListener('DOMContentLoaded', () => {
     'helpdesk': {
       title: 'Help Desk & Issue Tracking System',
       category: 'IT Service Management & Ticketing',
-      image: 'assets/projects/project-helpdesk.svg',
-      badge: 'Conceptual Vector Graphic',
+      image: 'assets/projects/project-helpdesk.jpg',
+      badge: 'Product Visual',
       tech: ['Power Apps Canvas', 'Power Automate', 'SharePoint Lists', 'SLA Monitoring', 'Teams Webhooks'],
       problem:
         'Internal IT and operational support requests submitted via email and chat were frequently lost, lacked priority classification, and had no measurable service level agreement (SLA) response tracking.',
@@ -334,6 +352,65 @@ document.addEventListener('DOMContentLoaded', () => {
         'Configured Power Automate cloud flows that monitor ticket resolution deadlines, alerting leads when tickets near SLA breach.',
         'Developed a Kanban-style triage board for support technicians with real-time status updates and resolution notes logging.'
       ]
+    },
+    'copilot-agent': {
+      title: 'Microsoft Copilot Studio — Ice Cream Shop AI Agent',
+      category: 'Hands-on Learning • Conversational AI',
+      image: 'assets/projects/project-copilot-agent.jpg',
+      badge: 'Hands-on Learning Project',
+      status: 'Hands-on Learning',
+      isLearning: true,
+      tech: ['Microsoft Copilot Studio', 'Agent Instructions', 'Knowledge Sources', 'Topic Customisation', 'Adaptive Cards', 'Power Automate Integration'],
+      problem:
+        'Wanted hands-on mastery of Microsoft Copilot Studio agent architecture — from designing clear system instructions and grounding responses in structured knowledge to building rich interactive cards and triggering backend Power Automate workflows.',
+      solution:
+        'Designed, configured, and tested an end-to-end Ice Cream Shop (Food shop) conversational AI agent in Microsoft Copilot Studio, combining custom instructions, knowledge grounding, tailored conversation topics, interactive Adaptive Cards, and Power Automate flow integration.',
+      contribution: [
+        'Configured agent persona, system instructions, and knowledge sources for accurate menu, flavour, pricing, and store Q&A responses.',
+        'Authorised and customised multi-turn conversation topics with branching logic, slot filling, and fallback handling.',
+        'Designed interactive Adaptive Cards to present flavours, toppings, and order confirmation summaries directly inside chat.',
+        'Integrated Power Automate cloud flows with the Copilot Studio agent to practice real-time automated order handling and end-to-end testing.'
+      ]
+    },
+    'farm2home': {
+      title: 'Farm2Home — Direct Farm Produce Online Store',
+      category: 'Hands-on Learning • Full-Stack Web App',
+      image: 'assets/projects/project-farm2home.jpg',
+      badge: 'Live Web Application',
+      status: 'Hands-on Learning • Live',
+      isLearning: true,
+      liveUrl: 'https://farm2home-app-gamma.vercel.app/',
+      tech: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'Python', 'FastAPI', 'Pydantic', 'JWT Auth', 'MongoDB Atlas', 'Mistral AI API', 'Google Antigravity', 'Vercel CI/CD'],
+      problem:
+        'Built from my own idea as a practical full-stack learning project to connect customers directly with fresh farm produce from the warehouse, combining modern e-commerce UX with an intelligent shopping assistant.',
+      solution:
+        'Designed and deployed a full-stack online store (React + TypeScript + Tailwind CSS + Vite frontend; Python FastAPI + Pydantic + JWT backend; MongoDB Atlas cloud database) featuring a Mistral AI chatbot (mistral-small-latest) with a live MongoDB fallback mechanism, hosted on Vercel with automatic GitHub CI/CD.',
+      contribution: [
+        'Architected and built the responsive storefront UI with React, TypeScript, Tailwind CSS, and Vite, leveraging Google Antigravity (Gemini AI) for architecture, coding, testing, photorealistic farmer visuals, and 3D mascots/videos.',
+        'Developed REST APIs and secure JWT authentication using Python, FastAPI, and Pydantic backed by MongoDB Atlas & MongoDB Compass.',
+        'Integrated Mistral AI API (mistral-small-latest) for the storefront chatbot with an automatic live MongoDB fallback mechanism for reliability.',
+        'Configured version control on GitHub and automated cloud CI/CD deployment on Vercel (live at farm2home-app-gamma.vercel.app).'
+      ]
+    },
+    'documind-ai': {
+      title: 'DocuMind AI — Intelligent Document Processing Platform',
+      category: 'Hands-on Learning • Android APK & Web PWA',
+      image: 'assets/projects/project-documind-ai.jpg',
+      badge: 'Android APK & Web PWA',
+      status: 'Hands-on Learning • Live',
+      isLearning: true,
+      liveUrl: 'https://documind-ai-gamma-six.vercel.app/#/dashboard',
+      tech: ['Flutter 3.47', 'Dart', 'Kotlin', 'Android Studio', 'Supabase', 'PostgreSQL 17', 'Edge Functions', 'Tesseract OCR 5', 'OpenCV 4.10', 'PDF.js', 'Google Gemini API', 'RLS & RBAC', 'Vercel'],
+      problem:
+        'Built from my own idea to help organisations automate repetitive HR document processing — including employee onboarding packets, certificate verification, structured data extraction, approval workflows, and candidate resume screening.',
+      solution:
+        'Developed a cross-platform Android (APK) and Web (PWA) intelligent document management platform using Flutter 3.47, Dart, and Kotlin MethodChannel for native OCR, Supabase (PostgreSQL 17, Edge Functions, Auth, RLS/RBAC) for backend/security, Tesseract OCR 5 + OpenCV 4.10 + PDF.js for scanning, and Google Gemini API for classification and extraction.',
+      contribution: [
+        'Built a unified responsive app for Android (APK) and Web (PWA) with Flutter 3.47 & Dart, plus native Android Kotlin integration via Flutter MethodChannel for on-device OCR processing.',
+        'Engineered document scanning and text extraction pipelines using Tesseract OCR 5, OpenCV 4.10, Tesseract.js, and PDF.js.',
+        'Integrated Google Gemini API for automated document classification, structured field extraction, missing-detail detection, and AI-assisted candidate resume screening.',
+        'Implemented Supabase backend with PostgreSQL 17, Edge Functions, JWT Authentication, Row Level Security (RLS), and Role-Based Access Control (RBAC), deployed to Vercel & Supabase Cloud.'
+      ]
     }
   };
 
@@ -343,6 +420,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const modalBadge = document.getElementById('modalBadge');
   const modalCat = document.getElementById('modalCat');
   const modalTitle = document.getElementById('modalTitle');
+  const modalStatusBadge = document.getElementById('modalStatusBadge');
+  const modalLiveBtn = document.getElementById('modalLiveBtn');
+  const modalNdaNotice = document.getElementById('modalNdaNotice');
   const modalTechStack = document.getElementById('modalTechStack');
   const modalProblem = document.getElementById('modalProblem');
   const modalSolution = document.getElementById('modalSolution');
@@ -359,6 +439,22 @@ document.addEventListener('DOMContentLoaded', () => {
     modalTitle.textContent = data.title;
     modalProblem.textContent = data.problem;
     modalSolution.textContent = data.solution;
+
+    if (modalStatusBadge) {
+      modalStatusBadge.textContent = data.status || 'Production Solution';
+      modalStatusBadge.classList.toggle('learning', Boolean(data.isLearning));
+    }
+    if (modalLiveBtn) {
+      if (data.liveUrl) {
+        modalLiveBtn.href = data.liveUrl;
+        modalLiveBtn.style.display = 'inline-flex';
+      } else {
+        modalLiveBtn.style.display = 'none';
+      }
+    }
+    if (modalNdaNotice) {
+      modalNdaNotice.style.display = data.isLearning ? 'none' : 'flex';
+    }
 
     // Render tech stack tags
     modalTechStack.innerHTML = '';

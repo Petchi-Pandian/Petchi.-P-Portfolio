@@ -1742,6 +1742,11 @@ input, textarea {
   border-radius: 4px;
 }
 
+.project-status.learning {
+  color: #38bdf8;
+  background: rgba(56, 189, 248, 0.14);
+}
+
 .project-title {
   font-size: 1.25rem;
   font-weight: 800;
@@ -1777,6 +1782,16 @@ input, textarea {
 
 .project-actions {
   margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.project-live-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
 }
 
 /* --------------------------------------------------------------------------
@@ -2364,6 +2379,13 @@ input, textarea {
   line-height: 1.2;
 }
 
+.modal-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
 .modal-status-badge {
   font-size: 0.78rem;
   font-weight: 700;
@@ -2372,6 +2394,12 @@ input, textarea {
   border: 1px solid rgba(52, 211, 153, 0.3);
   padding: 4px 12px;
   border-radius: var(--radius-full);
+}
+
+.modal-status-badge.learning {
+  color: #38bdf8;
+  background: rgba(56, 189, 248, 0.15);
+  border-color: rgba(56, 189, 248, 0.3);
 }
 
 .modal-tech-stack {
